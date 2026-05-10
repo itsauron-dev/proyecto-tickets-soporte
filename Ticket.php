@@ -8,6 +8,7 @@ class Ticket {
         $this->id = $id;
         $this->titulo = $titulo;
         $this->estado = 'Abierto'; // Todo ticket nuevo inicia abierto
+        // Comentario de prueba en la rama develop
     }
 
     public function resolverTicket() {
